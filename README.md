@@ -69,4 +69,5 @@
 ## Работа
 
 **Проект:** https://docs.google.com/spreadsheets/d/1XuIhqhVX4Vl8pkfs3TCSZMz3YkxU8nRoDo2DL0XAa8Y/edit?gid=1706520183#gid=1706520183
+
 **Баг-репорты:** https://docs.google.com/spreadsheets/d/1hRRVAYoa_YHmYOjzZF39FiX2sp_L3z7fEHwKP1zP0dk/edit?gid=1142275417#gid=1142275417
